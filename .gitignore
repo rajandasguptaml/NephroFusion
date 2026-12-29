@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+logs/
+raw/
+data/raw/
+*.joblib
+results/ieee_main/raw.pkl
+results/ieee_main/jobs/
+*.zip

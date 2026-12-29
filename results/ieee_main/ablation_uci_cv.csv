@@ -1,0 +1,13 @@
+variant,delta_auc,lo,hi,p
+Mean of experts (no gate),0.0,0.0,0.0,1.0
+Linear stacking (no gate),0.0,0.0,0.0,1.0
+w/o temperature scaling,0.0,0.0,0.0,1.0
+"gate, lambda 0",0.0,0.0,0.0,1.0
+Trees only (gated),0.0,0.0,0.0,1.0
+Neural only (gated),0.0,0.0,0.0,1.0
+w/o CatBoost,0.0,0.0,0.0,1.0
+w/o XGBoost,0.0,0.0,0.0,1.0
+w/o LightGBM,0.0,0.0,0.0,1.0
+w/o RandomForest,0.0,0.0,0.0,1.0
+w/o RenalFormer,0.0,0.0,0.0,1.0
+w/o TabM-mini,0.0,0.0,0.0,1.0

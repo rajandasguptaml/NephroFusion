@@ -1,0 +1,26 @@
+{
+ "L/ALB_CR_L.xpt": {
+  "sha256": "fc011a80d14419884559372a3196f0a268b494f4f2fa972d00be1f3a23ba3c41",
+  "bytes": 545440
+ },
+ "L/BIOPRO_L.xpt": {
+  "sha256": "912b345aad6b71d53a3bc299a7f3bb0d5530e9fa5b6e76d2d00103979861a476",
+  "bytes": 2425520
+ },
+ "L/BMX_L.xpt": {
+  "sha256": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170",
+  "bytes": 1563200
+ },
+ "L/BPXO_L.xpt": {
+  "sha256": "189aa9bed689d2c69cf8d780b01de85073276fea5694dd52cdf696229f9054a6",
+  "bytes": 696720
+ },
+ "L/DEMO_L.xpt": {
+  "sha256": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23",
+  "bytes": 2582160
+ },
+ "L/DIQ_L.xpt": {
+  "sha256": "9535a023673ae869afae19d842d8679e06f6a464606ac15900686b41ef05090f",
+  "bytes": 847600
+ }
+}

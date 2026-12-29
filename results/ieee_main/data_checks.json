@@ -1,0 +1,44 @@
+{
+ "nhanes": {
+  "adults": 5516,
+  "inputs": 32,
+  "ckd": 947,
+  "prevalence": 0.1716823785351704,
+  "low_egfr": 454,
+  "high_acr": 636,
+  "both": 143,
+  "empty_cells": 0.016650426033357507,
+  "missing_pattern_auc": {
+   "fold_mean": 0.5357310227014995,
+   "fold_sd": 0.016403790305552085,
+   "pooled_mean": 0.5294065442171115
+  },
+  "shap_top5": [
+   "age",
+   "bun",
+   "sbp",
+   "uric_acid",
+   "iron"
+  ]
+ },
+ "uci": {
+  "patients": 400,
+  "inputs": 24,
+  "ckd": 250,
+  "empty_cells": 0.10541666666666667,
+  "empty_cells_ckd": 0.15133333333333332,
+  "empty_cells_not_ckd": 0.028888888888888888,
+  "missing_pattern_auc": {
+   "fold_mean": 0.85804,
+   "fold_sd": 0.03406574797630582,
+   "pooled_mean": 0.8488666666666667
+  },
+  "shap_top5": [
+   "hemo",
+   "sg",
+   "rbc",
+   "sc",
+   "al"
+  ]
+ }
+}

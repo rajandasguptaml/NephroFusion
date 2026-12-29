@@ -1,0 +1,16 @@
+[
+ {
+  "cycle": "L",
+  "years": "2021-2023",
+  "adults_with_creatinine_and_acr": 5552,
+  "after_pregnancy_exclusion": 5516,
+  "ckd": 947,
+  "prevalence": 0.1716823785351704,
+  "low_egfr": 454,
+  "high_acr": 636,
+  "both": 143,
+  "missing_cells": 0.016650426033357507,
+  "rows_with_gaps": 2114,
+  "median_age": 56.0
+ }
+]

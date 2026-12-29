@@ -1,0 +1,31 @@
+{
+ "nhanes": {
+  "gate_mean_weights": {
+   "CatBoost": 0.17000000178813934,
+   "XGBoost": 0.1696999967098236,
+   "LightGBM": 0.1606999933719635,
+   "RandomForest": 0.17409999668598175,
+   "RenalFormer": 0.16410000622272491,
+   "TabM-mini": 0.1615000069141388
+  },
+  "gate_patient_sd_max_within_fold": 2.2798683403379982e-06,
+  "temperature": 1.0305098761162412
+ },
+ "uci": {
+  "gate_mean_weights": {
+   "CatBoost": 0.15610000491142273,
+   "XGBoost": 0.1526000052690506,
+   "LightGBM": 0.15800000727176666,
+   "RandomForest": 0.1477999985218048,
+   "RenalFormer": 0.20730000734329224,
+   "TabM-mini": 0.17820000648498535
+  },
+  "gate_patient_sd_max_within_fold": 0.028579840436577797,
+  "temperature": 0.2053558314497499
+ },
+ "holdout_nephrofusion_minus_xgboost": [
+  0.00762985143383621,
+  0.000909679834158686,
+  0.013762956351491376
+ ]
+}
